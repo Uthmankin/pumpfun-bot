@@ -1,20 +1,14 @@
 {
   "name": "pumpfun-bot",
   "version": "1.0.0",
-  "description": "PumpFun Trending Telegram Bot",
   "main": "bot.cjs",
   "scripts": {
-    "start": "node bot.cjs",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node bot.cjs"
   },
-  "keywords": ["telegram", "bot", "crypto", "pumpfun"],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "axios": "^1.13.1",
-    "moment": "^2.30.1",
-    "node-fetch": "^3.3.2",
     "telegraf": "^4.16.3",
-    "telegraf-session-local": "^2.1.1"
+    "telegraf-session-local": "^2.1.3",
+    "axios": "^1.6.2",
+    "moment": "^2.29.4"
   }
 }
